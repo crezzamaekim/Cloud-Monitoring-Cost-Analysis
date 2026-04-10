@@ -1,0 +1,5 @@
+flask
+prometheus-flask-exporter
+prometheus_client
+mysql-connector-python
+pandas
